@@ -1,5 +1,11 @@
 # Mokapi Mocking Demo
 
+> **This project is finished and kept for reference.** The mocked options do not
+> depend on any real account. The real queue that the **AWS (real SQS)** option was
+> demonstrated against was deleted on 2026-12-29, along with its credentials. To
+> try that option, use your own queue and credentials: see
+> [Provisioning the real SQS queue](#provisioning-the-real-sqs-queue).
+
 A small demo of using local, spec- or config-driven mocks to stand in for
 real third-party services, instead of hand-rolling fake servers and poking
 them with Postman. Two tools illustrate the same practice for different
